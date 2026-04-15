@@ -1,3 +1,5 @@
+![ETL Workflow](https://github.com/Trapholo01/largest-banks-etl-pipeline/actions/workflows/etl.yml/badge.svg)
+
 # Largest Banks ETL Pipeline
 
 ## Automation
